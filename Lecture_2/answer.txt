@@ -1,0 +1,23 @@
+77 6F 72 6C 64
+
+position of image data:
+	1 bit: 0x0000003E
+	24 bits: 0x00000036
+
+
+my computer could not run hello_world.exe because it does not have an appropriate application for that
+it did not change the bytes inside the file
+
+when I try to save the changes I made to hello_world.txt, it saves as a separate file
+
+disks:
+	1. 1
+	2.
+		- Storage: 476.92 GB
+		- Maximum interface speed: 3940 MB/s (PCIe 3.0 x4)
+		- Maximum read speed: 1839 MB/s
+	3. 1. recovery partition
+	   2. EFI system partition
+	   3. boot, page file, crash dump, basic data partition
+	   4. recovery partition 
+

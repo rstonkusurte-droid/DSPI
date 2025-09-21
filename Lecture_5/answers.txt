@@ -1,0 +1,17 @@
+1. IP address: 145.118.250.3
+   local IP address: 192.168.27.186
+   default gateway: 192.168.27.64
+
+2. IP address: 145.118.250.3
+   local IP address: 145.138.213.14
+   default gateway: 192.168.27.64
+   the display of the IP address locally changed because the VPN replaces the IP address with the one of the VPN server
+
+3. IP address is public
+   gateway is private
+
+4. The Hague, South Holland, the Netherlands
+
+5. the first hub is at my IP address, the last one is at the IP address of Google
+
+6. Amsterdam, South Holland, the Netherlands

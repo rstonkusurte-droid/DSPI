@@ -1,0 +1,14 @@
+1. Processor	11th Gen Intel(R) Core(TM) i5-1145G7, 4 Cores, @ 2.60GHz
+2. type: DDR4, model: CT16G4SFRA32A.8FF1, speed: 3200MHz, amount: 32 GB
+3. Intel(R) Iris(R) Xe Graphics, 15.6 GB
+4. HP T76 Ver. 01.17.01, 03/05/2024
+5. UEFI boot order
+	1. OS Boot Manager
+	2. USB drive
+	3. USB CD or DVD drive
+	4. Network adapter
+	- yes, it can boot from a USB disk
+6. current resolution: 1920 x 1080
+	after flipping the changing the orientation of the screen, the view flipped sideways and the applications adapted
+	portrait mode would be more comfortable to use when no active things need to be done with the computer, so it could be put on the side, making a stand.
+	after changing the resolution, not only the quality of the images got poorer, but the screen got smaller
